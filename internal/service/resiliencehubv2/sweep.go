@@ -21,7 +21,9 @@ func RegisterSweepers() {
 	awsv2.Register("aws_resiliencehubv2_policy", sweepPolicies,
 		"aws_resiliencehubv2_service",
 	)
-	awsv2.Register("aws_resiliencehubv2_system", sweepSystems)
+	awsv2.Register("aws_resiliencehubv2_system", sweepSystems,
+		"aws_resiliencehubv2_service",
+	)
 	awsv2.Register("aws_resiliencehubv2_service", sweepServices,
 		"aws_resiliencehubv2_input_source",
 	)
